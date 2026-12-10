@@ -2,7 +2,9 @@
 
 <a class="button button-dark" href="{{ site.event.registration_url }}">{{ site.event.registration_label }}</a>
 
-_Registration deadline_: December 8th 2026
+~~_Registration deadline_: December 8th 2026~~
+
+_Extended Registration Deadline_: December 18th 2026!
 
 If the number of applicants exceeds the available spots, the organizers will select participants based on the evaluation of the submitted forms and their resulting ranking. Selected participants will be notified by email.
 
